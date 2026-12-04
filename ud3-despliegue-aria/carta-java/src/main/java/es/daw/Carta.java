@@ -25,4 +25,9 @@ public class Carta {
  }
  return productos.get(producto) * cantidad;
  }
+  @Test
+ void ningunPrecioPasaDeDiezEuros() {
+ assertTrue(carta.getProductos().values().stream()
+ .allMatch(precio -> precio > 0 && precio < 10));
+ }
 }

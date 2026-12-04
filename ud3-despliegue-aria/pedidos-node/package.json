@@ -8,5 +8,11 @@
     "start": "node --env-file=entornos/produccion.env server.js",
     "test": "node --test",
     "formato": "prettier --write *.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "prettier": "^3.10.2"
   }
 }
